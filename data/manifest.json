@@ -10741,31 +10741,52 @@
   "gen-c10738.json.gz",
   "gen-c10739.json.gz",
   "gen-c10740.json.gz",
-  "gen-c10741.json.gz"
+  "gen-c10741.json.gz",
+  "gen-c10742.json.gz",
+  "gen-c10743.json.gz",
+  "gen-c10744.json.gz",
+  "gen-c10745.json.gz",
+  "gen-c10746.json.gz",
+  "gen-c10747.json.gz",
+  "gen-c10748.json.gz",
+  "gen-c10749.json.gz",
+  "gen-c10750.json.gz",
+  "gen-c10751.json.gz",
+  "gen-c10752.json.gz",
+  "gen-c10753.json.gz",
+  "gen-c10754.json.gz",
+  "gen-c10755.json.gz",
+  "gen-c10756.json.gz",
+  "gen-c10757.json.gz",
+  "gen-c10758.json.gz",
+  "gen-c10759.json.gz",
+  "gen-c10760.json.gz",
+  "gen-c10761.json.gz",
+  "gen-c10762.json.gz"
  ],
- "count": 1611225,
+ "count": 1614375,
  "per_family": {
-  "jet": 76825,
-  "medical": 76825,
-  "food": 76825,
-  "candy": 76825,
-  "nanoplasma": 76825,
-  "lightbot": 76825,
-  "car": 76825,
-  "engine": 76825,
-  "toy": 76825,
-  "tool": 76825,
-  "furniture": 76825,
-  "clothing": 76825,
-  "game": 76825,
-  "instrument": 76825,
-  "robot": 76825,
-  "building": 76825,
-  "mix-car-engine": 76825,
-  "mix-toy-lightbot": 76825,
-  "mix-food-candy": 76825,
-  "mix-jet-engine": 76825,
-  "videogame": 74725
+  "jet": 76975,
+  "medical": 76975,
+  "food": 76975,
+  "candy": 76975,
+  "nanoplasma": 76975,
+  "lightbot": 76975,
+  "car": 76975,
+  "engine": 76975,
+  "toy": 76975,
+  "tool": 76975,
+  "furniture": 76975,
+  "clothing": 76975,
+  "game": 76975,
+  "instrument": 76975,
+  "robot": 76975,
+  "building": 76975,
+  "mix-car-engine": 76975,
+  "mix-toy-lightbot": 76975,
+  "mix-food-candy": 76975,
+  "mix-jet-engine": 76975,
+  "videogame": 74875
  },
  "site": "The Signature Boundless Generator Archive",
  "site_id": "SIGNATURE-BOUNDLESS-GENERATORS",
@@ -10795,27 +10816,27 @@
   "videogame": "JAH-GF-21"
  },
  "latest_ids": {
-  "jet": "JAH-GEN-JET-076825",
-  "medical": "JAH-GEN-MEDICAL-076825",
-  "food": "JAH-GEN-FOOD-076825",
-  "candy": "JAH-GEN-CANDY-076825",
-  "nanoplasma": "JAH-GEN-NANOPLASMA-076825",
-  "lightbot": "JAH-GEN-LIGHTBOT-076825",
-  "car": "JAH-GEN-CAR-076825",
-  "engine": "JAH-GEN-ENGINE-076825",
-  "toy": "JAH-GEN-TOY-076825",
-  "tool": "JAH-GEN-TOOL-076825",
-  "furniture": "JAH-GEN-FURNITURE-076825",
-  "clothing": "JAH-GEN-CLOTHING-076825",
-  "game": "JAH-GEN-GAME-076825",
-  "instrument": "JAH-GEN-INSTRUMENT-076825",
-  "robot": "JAH-GEN-ROBOT-076825",
-  "building": "JAH-GEN-BUILDING-076825",
-  "mix-car-engine": "JAH-GEN-MIXCARENGINE-076825",
-  "mix-toy-lightbot": "JAH-GEN-MIXTOYLIGHTBOT-076825",
-  "mix-food-candy": "JAH-GEN-MIXFOODCANDY-076825",
-  "mix-jet-engine": "JAH-GEN-MIXJETENGINE-076825",
-  "videogame": "JAH-GEN-VIDEOGAME-074725"
+  "jet": "JAH-GEN-JET-076975",
+  "medical": "JAH-GEN-MEDICAL-076975",
+  "food": "JAH-GEN-FOOD-076975",
+  "candy": "JAH-GEN-CANDY-076975",
+  "nanoplasma": "JAH-GEN-NANOPLASMA-076975",
+  "lightbot": "JAH-GEN-LIGHTBOT-076975",
+  "car": "JAH-GEN-CAR-076975",
+  "engine": "JAH-GEN-ENGINE-076975",
+  "toy": "JAH-GEN-TOY-076975",
+  "tool": "JAH-GEN-TOOL-076975",
+  "furniture": "JAH-GEN-FURNITURE-076975",
+  "clothing": "JAH-GEN-CLOTHING-076975",
+  "game": "JAH-GEN-GAME-076975",
+  "instrument": "JAH-GEN-INSTRUMENT-076975",
+  "robot": "JAH-GEN-ROBOT-076975",
+  "building": "JAH-GEN-BUILDING-076975",
+  "mix-car-engine": "JAH-GEN-MIXCARENGINE-076975",
+  "mix-toy-lightbot": "JAH-GEN-MIXTOYLIGHTBOT-076975",
+  "mix-food-candy": "JAH-GEN-MIXFOODCANDY-076975",
+  "mix-jet-engine": "JAH-GEN-MIXJETENGINE-076975",
+  "videogame": "JAH-GEN-VIDEOGAME-074875"
  },
  "earliest_ids": {
   "jet": "JAH-GEN-JET-000001",
@@ -86031,17 +86052,159 @@
   {
    "chunk": "gen-c10741.json.gz",
    "first_id": "JAH-GEN-VIDEOGAME-074651",
-   "last_id": "JAH-GEN-VIDEOGAME-074725",
+   "last_id": "JAH-GEN-JET-076900",
+   "count": 150,
+   "sha256": "104474c6cba6471c351edca8cf5e528bc22fff5bded38338d6d27dc1029a729a"
+  },
+  {
+   "chunk": "gen-c10742.json.gz",
+   "first_id": "JAH-GEN-JET-076901",
+   "last_id": "JAH-GEN-MEDICAL-076900",
+   "count": 150,
+   "sha256": "3b157976427a7ac82f8b015638730e1924c2edfc7a6c3f56944fe3ca166b1ac5"
+  },
+  {
+   "chunk": "gen-c10743.json.gz",
+   "first_id": "JAH-GEN-MEDICAL-076901",
+   "last_id": "JAH-GEN-FOOD-076900",
+   "count": 150,
+   "sha256": "8010e7f100730be72fea9260858ee046e31438be16febe910d17e6947cdd3e02"
+  },
+  {
+   "chunk": "gen-c10744.json.gz",
+   "first_id": "JAH-GEN-FOOD-076901",
+   "last_id": "JAH-GEN-CANDY-076900",
+   "count": 150,
+   "sha256": "f0000ee96a095c76b3fc9d2713ce0d99eb36ac19925d32bbde9a49d3baba41fa"
+  },
+  {
+   "chunk": "gen-c10745.json.gz",
+   "first_id": "JAH-GEN-CANDY-076901",
+   "last_id": "JAH-GEN-NANOPLASMA-076900",
+   "count": 150,
+   "sha256": "ab925961418d1107f5b0fc3996c9d96283e9d780d75df7d8a3ae95fd2b83f0db"
+  },
+  {
+   "chunk": "gen-c10746.json.gz",
+   "first_id": "JAH-GEN-NANOPLASMA-076901",
+   "last_id": "JAH-GEN-LIGHTBOT-076900",
+   "count": 150,
+   "sha256": "b86c55cddb414e2add131202672f9d34e0f1507376b1f944797b801490962910"
+  },
+  {
+   "chunk": "gen-c10747.json.gz",
+   "first_id": "JAH-GEN-LIGHTBOT-076901",
+   "last_id": "JAH-GEN-CAR-076900",
+   "count": 150,
+   "sha256": "92031204a858a030a32e603e38f4cc58da11d795f737c834e97bd180dc83e781"
+  },
+  {
+   "chunk": "gen-c10748.json.gz",
+   "first_id": "JAH-GEN-CAR-076901",
+   "last_id": "JAH-GEN-ENGINE-076900",
+   "count": 150,
+   "sha256": "3f9a818aaecc179f0157b99c22af96c9942b976f819d30c3927732c1b6f371be"
+  },
+  {
+   "chunk": "gen-c10749.json.gz",
+   "first_id": "JAH-GEN-ENGINE-076901",
+   "last_id": "JAH-GEN-TOY-076900",
+   "count": 150,
+   "sha256": "f4220d19d50023b6c78ea66624aec3b7840479d616bbfe33ca80568b9924bc0b"
+  },
+  {
+   "chunk": "gen-c10750.json.gz",
+   "first_id": "JAH-GEN-TOY-076901",
+   "last_id": "JAH-GEN-TOOL-076900",
+   "count": 150,
+   "sha256": "d7a364203bd89d50e47e849bcd921fd9605d3e696c42985bda6132a98e343c07"
+  },
+  {
+   "chunk": "gen-c10751.json.gz",
+   "first_id": "JAH-GEN-TOOL-076901",
+   "last_id": "JAH-GEN-FURNITURE-076900",
+   "count": 150,
+   "sha256": "2ce30dda0307f4a873e9cdabffc21510c4505c2c85a9e2e7e8cd985da891057b"
+  },
+  {
+   "chunk": "gen-c10752.json.gz",
+   "first_id": "JAH-GEN-FURNITURE-076901",
+   "last_id": "JAH-GEN-CLOTHING-076900",
+   "count": 150,
+   "sha256": "defb0d5e0c901fe3ee2b8deeff48fd2b091d4db106680a4f81b0c545c5a53fa2"
+  },
+  {
+   "chunk": "gen-c10753.json.gz",
+   "first_id": "JAH-GEN-CLOTHING-076901",
+   "last_id": "JAH-GEN-GAME-076900",
+   "count": 150,
+   "sha256": "f5d52b6a2840cc59b11d6fc0d43a93682776015412e11beb9399ed070c87438f"
+  },
+  {
+   "chunk": "gen-c10754.json.gz",
+   "first_id": "JAH-GEN-GAME-076901",
+   "last_id": "JAH-GEN-INSTRUMENT-076900",
+   "count": 150,
+   "sha256": "9a6c4ccdd540ed0100ae24179b94217d11fd3cc26ecfcb775f706c26af6749f1"
+  },
+  {
+   "chunk": "gen-c10755.json.gz",
+   "first_id": "JAH-GEN-INSTRUMENT-076901",
+   "last_id": "JAH-GEN-ROBOT-076900",
+   "count": 150,
+   "sha256": "a4129ae937982f33f49486b0d298f9aa12d5cca5306ca4c169d5c885739edd70"
+  },
+  {
+   "chunk": "gen-c10756.json.gz",
+   "first_id": "JAH-GEN-ROBOT-076901",
+   "last_id": "JAH-GEN-BUILDING-076900",
+   "count": 150,
+   "sha256": "0a0817311d8b6ad4e55227596b66fe43cb4f56338f239d731c8b74f521c73fc5"
+  },
+  {
+   "chunk": "gen-c10757.json.gz",
+   "first_id": "JAH-GEN-BUILDING-076901",
+   "last_id": "JAH-GEN-MIXCARENGINE-076900",
+   "count": 150,
+   "sha256": "4b9a0ba7380d88f57354e094196bec017d9386641e08005d213c1eaf66c64f84"
+  },
+  {
+   "chunk": "gen-c10758.json.gz",
+   "first_id": "JAH-GEN-MIXCARENGINE-076901",
+   "last_id": "JAH-GEN-MIXTOYLIGHTB-076900",
+   "count": 150,
+   "sha256": "fed04f6d53451b5ef1fa8b6a50bc968bfb4c7ebc0665a9beac45e8b94fe72292"
+  },
+  {
+   "chunk": "gen-c10759.json.gz",
+   "first_id": "JAH-GEN-MIXTOYLIGHTB-076901",
+   "last_id": "JAH-GEN-MIXFOODCANDY-076900",
+   "count": 150,
+   "sha256": "76bd742bb38072bca1df92be91af7d9a630bf6166cf7399d60971ee5daeb9b30"
+  },
+  {
+   "chunk": "gen-c10760.json.gz",
+   "first_id": "JAH-GEN-MIXFOODCANDY-076901",
+   "last_id": "JAH-GEN-MIXJETENGINE-076900",
+   "count": 150,
+   "sha256": "79aa2a75399e39d88f0d31fc0d0233343e4abc63734cb13f2d2cb5e7f39d1657"
+  },
+  {
+   "chunk": "gen-c10761.json.gz",
+   "first_id": "JAH-GEN-MIXJETENGINE-076901",
+   "last_id": "JAH-GEN-VIDEOGAME-074800",
+   "count": 150,
+   "sha256": "77fea2d0cc932a6ec67e3c47d044dc1aeac4ac45febf2d535388db13961bc2eb"
+  },
+  {
+   "chunk": "gen-c10762.json.gz",
+   "first_id": "JAH-GEN-VIDEOGAME-074801",
+   "last_id": "JAH-GEN-VIDEOGAME-074875",
    "count": 75,
-   "sha256": "d9f571915ce7fb4d1076e5f77da5b0c903ce56df8b069c4650be910fcae8912a"
+   "sha256": "e09d66a82a0ba850f75fa61efd1cf3cfc8a5cf144b1a383f7e6093a4cf5e4611"
   }
  ],
  "drip_history": [
-  {
-   "date": "2026-11-22T12:33:48Z",
-   "added": 3150,
-   "per_family": 150
-  },
   {
    "date": "2026-11-22T14:33:55Z",
    "added": 3150,
@@ -86286,6 +86449,11 @@
    "date": "2026-12-01T16:34:00Z",
    "added": 3150,
    "per_family": 150
+  },
+  {
+   "date": "2026-12-01T18:33:54Z",
+   "added": 3150,
+   "per_family": 150
   }
  ],
  "archive_version": "2026-12-01",
@@ -86294,8 +86462,8 @@
  "schema_version": "1.0",
  "index_version": "1.0",
  "index_url": "data/index.json.gz",
- "updated": "2026-12-01T16:34:00Z",
+ "updated": "2026-12-01T18:33:54Z",
  "canonical_url": "https://justinahiggins614-cmyk.github.io/signature-boundless-generators/",
  "id_scheme": "JAH-GEN-<FAMILY>-<seed 6-digit> (family key uppercased); universal solves JAH-GEN-CUSTOM-<base36 hash>",
- "index_sha256": "c9f63178dbc9b0b7f55c365334e24d93b98ee0497b72b15a58362d8203dfcd73"
+ "index_sha256": "1bd5921f117ac88394fecd54da59935142ef04f52d2cc0349ac8e234fe78969e"
 }
